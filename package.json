@@ -1,0 +1,11 @@
+{
+  "name": "triviabot",
+  "version": "1.0.0",
+  "description": "A bot that runs trivia rounds and keeps a leaderboard.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
